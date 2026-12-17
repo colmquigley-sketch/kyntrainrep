@@ -6,4 +6,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Print greeting
-        run: echo "command_that_does_not_exist"
+        run: echo "Hello from Github Actions"
